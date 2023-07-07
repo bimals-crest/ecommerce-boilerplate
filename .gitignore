@@ -106,7 +106,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -144,5 +143,6 @@ static_root
 
 .DS_Store
 .idea
-.vscode
 .atom
+config.bat
+node_modules
